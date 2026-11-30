@@ -1,0 +1,22 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask / local environment overrides
+.env
+instance/
+.webassets-cache
+
+# Testing & tooling
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
